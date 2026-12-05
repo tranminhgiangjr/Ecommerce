@@ -1,4 +1,41 @@
+import { Col } from "antd";
+import { WrapperHeader, WrapperHeaderAccount, WrapperTextHeader, WrapperTextHeaderSmall } from "./style";
+import Search from "antd/es/transfer/search";
+import { CaretDownOutlined, ShoppingCartOutlined, UserOutlined } from "@ant-design/icons";
 const HeaderComponent = () => {
-  return <div>HeaderComponent</div>;
+  return (
+    <div>
+      <WrapperHeader gutter={16}>
+        <Col span={6}>
+          <WrapperTextHeader>Giang Coder</WrapperTextHeader>
+        </Col>
+        <Col span={12}>
+          <Search
+            placeholder="input search text"
+            //onSearch={onSearch}
+            enterButton
+          />
+        </Col>
+        <Col span={6} style={{ display: "flex", gap: "20px" }}>
+          <WrapperHeaderAccount>
+            <div>
+              <UserOutlined style={{ fontSize: "30px" }} />
+            </div>
+            <div>
+              <WrapperTextHeaderSmall>Đăng nhập/Đăng ký</WrapperTextHeaderSmall>
+              <div>
+                <WrapperTextHeaderSmall>Tài khoản</WrapperTextHeaderSmall>
+                <CaretDownOutlined />
+              </div>
+            </div>
+          </WrapperHeaderAccount>
+          <div>
+            <ShoppingCartOutlined style={{ fontSize: "30px", color: "#fff" }} />
+            <span>Giỏ hàng</span>
+          </div>
+        </Col>
+      </WrapperHeader>
+    </div>
+  );
 };
 export default HeaderComponent;
