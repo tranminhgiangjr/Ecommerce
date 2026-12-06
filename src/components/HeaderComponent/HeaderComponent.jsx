@@ -12,7 +12,7 @@ const HeaderComponent = () => {
         <Col span={12}>
           <ButtonInputSearch size="large" textButton="Tìm kiếm" placeholder="Input Search Text" />
         </Col>
-        <Col span={6} style={{ display: "flex", gap: "20px", alignItems: "center"}}>
+        <Col span={6} style={{ display: "flex", gap: "20px", alignItems: "center" }}>
           <WrapperHeaderAccount>
             <div>
               <UserOutlined style={{ fontSize: "30px" }} />
