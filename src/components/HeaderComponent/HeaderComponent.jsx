@@ -1,7 +1,7 @@
 import { Col } from "antd";
 import { WrapperHeader, WrapperHeaderAccount, WrapperTextHeader, WrapperTextHeaderSmall } from "./style";
-import Search from "antd/es/transfer/search";
 import { CaretDownOutlined, ShoppingCartOutlined, UserOutlined } from "@ant-design/icons";
+import ButtonInputSearch from "../ButtonInputSearch/ButtonInputSearch";
 const HeaderComponent = () => {
   return (
     <div>
@@ -10,13 +10,9 @@ const HeaderComponent = () => {
           <WrapperTextHeader>Giang Coder</WrapperTextHeader>
         </Col>
         <Col span={12}>
-          <Search
-            placeholder="input search text"
-            //onSearch={onSearch}
-            enterButton
-          />
+          <ButtonInputSearch size="large" textButton="Tìm kiếm" placeholder="Input Search Text" />
         </Col>
-        <Col span={6} style={{ display: "flex", gap: "20px" }}>
+        <Col span={6} style={{ display: "flex", gap: "20px", alignItems: "center"}}>
           <WrapperHeaderAccount>
             <div>
               <UserOutlined style={{ fontSize: "30px" }} />
