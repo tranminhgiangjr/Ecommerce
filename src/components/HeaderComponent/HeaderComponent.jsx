@@ -27,7 +27,7 @@ const HeaderComponent = () => {
           </WrapperHeaderAccount>
           <div>
             <ShoppingCartOutlined style={{ fontSize: "30px", color: "#fff" }} />
-            <span>Giỏ hàng</span>
+            <WrapperTextHeaderSmall>Giỏ hàng</WrapperTextHeaderSmall>
           </div>
         </Col>
       </WrapperHeader>
