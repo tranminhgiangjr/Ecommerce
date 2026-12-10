@@ -5,8 +5,10 @@ const CardComponent = () => {
   return (
     <WrapperCardStyle
       hoverable
-      headStyle={{ width: "200px", height: "200px" }}
-      bodyStyle={{ padding: "12px" }}
+      styles={{
+        header: { width: "200px", height: "200px" },
+        body: { padding: "12px" },
+      }}
       variant="borderless"
       style={{ width: 200 }}
       cover={<img draggable={false} alt="example" src="https://os.alipayobjects.com/rmsportal/QBnOOoLaAfKPirc.png" />}>
